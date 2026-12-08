@@ -1,0 +1,28 @@
+# Local notes and csv files
+/notes/initial_notes.txt
+/data/test.csv
+/data/train.csv
+
+# Jupyter and IPython
+.ipynb_checkpoints/
+.ipython/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment settings
+.env
+.env.*
+!.env.example
+
+# Editor and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
