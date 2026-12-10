@@ -2,6 +2,7 @@
 /notes/initial_notes.txt
 /data/test.csv
 /data/train.csv
+/data/data_description.txt
 
 # Jupyter and IPython
 .ipynb_checkpoints/

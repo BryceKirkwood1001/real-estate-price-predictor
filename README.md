@@ -98,7 +98,7 @@ This suggests that the model may have greater difficulty predicting expensive or
 
 ```text
 real-estate-price-predictor/
-├── notebooks/
+├── notes/
 │   ├── 01_data_exploration.ipynb
 │   └── 02_model_training.ipynb
 ├── data/
